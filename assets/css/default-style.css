@@ -163,7 +163,7 @@ h1 { font-size: var(--h1-size); }
 
 [class^="language-"], .info, .extra, .spoiler { margin: var(--content-block-margin); margin-left: 0; margin-right: 0; padding: var(--content-block-pad-y) var(--content-block-padding); border-width: 0px; border-color: var(--border-info); border-style: solid; border-radius: var(--content-block-radius); background: var(--bg-info); }
 
-.info { border-color: var(--border-info); background: var(--bg-info); }
+.info { border-color: var(--border-info); background: var(--bg-info); --title: var(--border-info); }
 
 .extra { border-color: var(--border-extra); background: var(--bg-extra); }
 
