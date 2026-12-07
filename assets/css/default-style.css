@@ -107,7 +107,7 @@ body { min-width: 0; width: 100%; min-height: 100vh; margin: 0; display: flex; f
 
 .content-wrapper { flex: 1 0 auto; max-width: var(--max-page-width); padding: 0px; width: calc(100% - (var(--base-margin) * 2)); margin: var(--base-margin) auto; align-items: stretch; display: flex; flex-direction: column; text-align: left; }
 
-section { margin: var(--base-margin); padding: var(--root-pad); padding-top: 0px; overflow-y: hidden; border-radius: var(--inner-radius); background: var(--bg-section); }
+section { padding: var(--root-pad); padding-top: 0px; overflow-y: hidden; background: var(--bg-section); }
 
 .page-wrapper { display: flex; flex-direction: column; padding-top: var(--root-pad); margin-top: var(--base-margin); overflow-y: hidden; border-radius: var(--border-radius); background: var(--bg-ui); }
 
@@ -199,7 +199,7 @@ footer { margin: 0 auto; width: calc(100% - (var(--base-margin) * 2)); padding-b
 
 .path-bar__container { width: 100%; padding: var(--root-pad); padding-top: var(--top-pad); border-radius: var(--border-radius) var(--border-radius) var(--bottom-radius) var(--bottom-radius); background: var(--bg-ui); }
 
-.path-bar { display: flex; flex-direction: row; align-items: center; justify-content: left; max-width: var(--max-page-width); font-size: var(--path-bar-font-size); font-family: var(--font-family); border-width: 0px; border-style: solid; border-color: var(--bg-ui); border-bottom-width: var(--separator-width); border-radius: 0 0 var(--bottom-radius) var(--bottom-radius); }
+.path-bar { display: flex; flex-direction: row; align-items: center; justify-content: left; max-width: var(--max-page-width); font-size: var(--path-bar-font-size); font-family: var(--font-family); border-width: 0px; border-style: solid; border-color: var(--bg-ui); border-radius: 0 0 var(--bottom-radius) var(--bottom-radius); }
 @media (prefers-reduced-motion: no-preference) { .path-bar { transition-property: border-width; transition-duration: 0.2s; transition-timing-function: ease-in-out; } }
 
 .path-bar-pinned { --separator-width: 4.5px; --top-pad: var(--root-pad); position: fixed; top: 0; z-index: 1000; max-width: none; width: calc(100% - 2*var(--base-margin)); box-shadow: 0 4.5px 0 0 var(--bg-base); padding-top: var(--base-margin); background: var(--bg-base); }
