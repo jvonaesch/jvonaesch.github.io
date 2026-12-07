@@ -202,7 +202,7 @@ footer { margin: 0 auto; width: calc(100% - (var(--base-margin) * 2)); padding-b
 .path-bar { display: flex; flex-direction: row; align-items: center; justify-content: left; max-width: var(--max-page-width); font-size: var(--path-bar-font-size); font-family: var(--font-family); border-width: 0px; border-style: solid; border-color: var(--bg-ui); border-radius: 0 0 var(--bottom-radius) var(--bottom-radius); }
 @media (prefers-reduced-motion: no-preference) { .path-bar { transition-property: border-width; transition-duration: 0.2s; transition-timing-function: ease-in-out; } }
 
-.path-bar-pinned { --separator-width: 4.5px; --top-pad: var(--root-pad); position: fixed; top: 0; z-index: 1000; max-width: none; width: calc(100% - 2*var(--base-margin)); box-shadow: 0 4.5px 0 0 var(--bg-base); padding-top: var(--base-margin); background: var(--bg-base); }
+.path-bar-pinned { --separator-width: 4.5px; --top-pad: var(--root-pad); position: fixed; top: 0; z-index: 1000; max-width: none; width: calc(100% - 2*var(--base-margin)); padding-top: var(--base-margin); background: var(--bg-base); }
 
 .path-bar__item, .path-bar__item:visited, .path-bar__item:active, .path-bar__separator { text-decoration: none; color: var(--subtle-text); }
 
