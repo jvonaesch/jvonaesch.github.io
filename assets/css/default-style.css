@@ -131,7 +131,7 @@ button:hover { background: var(--bg-accent); color: var(--title); }
 
 .video-embed { aspect-ratio: 16 / 9; border-radius: var(--inner-radius); border-style: solid; color: var(--bg-accent); margin-top: 0px; width: 100%; max-width: var(--video-max-width); margin-right: 2%; margin-bottom: var(--video-margin-bottom); }
 
-.notebook-embed { width: 100%; height: 0; max-height: var(--notebook-max-height); display: block; border-radius: var(--inner-radius); }
+.notebook-embed { width: 100%; border-radius: var(--inner-radius); }
 
 .spoiler__toggle { position: absolute; top: var(--spoiler-top); left: var(--spoiler-left); width: var(--icon-size); height: var(--font-size); padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; }
 
